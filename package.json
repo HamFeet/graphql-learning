@@ -1,9 +1,9 @@
 {
   "name": "graphql-marketplace",
   "version": "1.0.0",
-  "main": "index.js",
+  "main": "index.ts",
   "scripts": {
-    "dev": "ts-node index.ts"
+    "dev": "node --loader ts-node/esm index.ts"
   },
   "type": "module",
   "keywords": [],
