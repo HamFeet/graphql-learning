@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "main": "index.ts",
   "scripts": {
-  "dev": "node --no-warnings --loader ts-node/esm index.ts"
+    "dev": "node --no-warnings --loader ts-node/esm src/index.ts"
   },
   "type": "module",
   "keywords": [],
