@@ -23,4 +23,12 @@ export const typeDefs = `#graphql
     users: [User!]!
     listings: [Listing!]!
   }
+
+  type Mutation {
+    createListing(
+      title: String!
+      price: Int!
+      sellerId: ID!
+    ): Listing!
+  }
 `;
